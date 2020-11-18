@@ -30,9 +30,9 @@
   "license": "MIT",
   "main": "n/a",
   "scripts": {
-    "dev": "gatsby develop -o",
+    "dev": "node init && gatsby develop -o",
     "develop": "gatsby develop",
-    "start": "npm run develop",
-    "build": "gatsby build"
+    "start": "node init && npm run develop",
+    "build": "node init && gatsby build"
   }
 }

@@ -701,4 +701,4 @@ module.exports = async (
   })
 
   return getConfig()
-}
+};

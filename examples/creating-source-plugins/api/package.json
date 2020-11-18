@@ -23,7 +23,7 @@
     "graphql-yoga"
   ],
   "scripts": {
-    "start": "node src/index.js",
+    "start": "node init && node src/index.js",
     "lint": "eslint *.js src",
     "lint-fix": "eslint *.js src --fix"
   },

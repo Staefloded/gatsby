@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "data-update": "cross-env NODE_ENV=production node bin/site.js data-update",
     "clean": "gatsby clean",
     "develop": "gatsby develop",
@@ -13,7 +13,7 @@
     "serve": "gatsby serve",
     "site": "cross-env NODE_ENV=development node bin/site.js",
     "setup": "cross-env NODE_ENV=development node bin/site.js setup",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
   },
   "dependencies": {

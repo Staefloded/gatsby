@@ -2,7 +2,7 @@
   "name": "using-sqip",
   "description": "Gatsby example site using the sqip transformer plugin",
   "version": "1.0.0",
-  "author": "Benedikt Rötsch <info@benedikt-roetsch.de>",
+  "author": "Benedikt R\u00f6tsch <info@benedikt-roetsch.de>",
   "dependencies": {
     "gatsby": "next",
     "gatsby-image": "next",
@@ -18,10 +18,10 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write 'src/**/*.js'",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {

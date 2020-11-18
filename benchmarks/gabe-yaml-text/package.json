@@ -7,7 +7,7 @@
   "license": "MIT",
   "scripts": {
     "bench": "rm -rf gendata.yaml; gatsby clean; N=${N:-512} node gen.js; CI=1 node --max_old_space_size=${M:-2}000 node_modules/.bin/gatsby build",
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "clean": "gatsby clean",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,json,md}\""

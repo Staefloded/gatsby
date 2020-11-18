@@ -6,7 +6,7 @@
     "bench": "set -x; gatsby clean; NUM_PAGES=${NUM_PAGES:-2000} gatsby build",
     "clean": "gatsby clean",
     "develop": "gatsby develop",
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "data-update": "ts-node scripts/data-update.ts",
     "serve": "gatsby serve"
   },

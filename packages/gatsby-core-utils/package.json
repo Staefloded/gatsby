@@ -1,6 +1,6 @@
 {
   "name": "gatsby-core-utils",
-  "version": "1.5.0-next.0",
+  "version": "1.6.0-next.0",
   "description": "A collection of gatsby utils used in different gatsby packages",
   "keywords": [
     "gatsby",
@@ -17,7 +17,7 @@
     "directory": "packages/gatsby-core-utils"
   },
   "scripts": {
-    "build": "babel src --out-dir dist/ --ignore \"**/__tests__\" --ignore \"**/__mocks__\" --extensions \".ts\"",
+    "build": "node init && babel src --out-dir dist/ --ignore \"**/__tests__\" --ignore \"**/__mocks__\" --extensions \".ts\"",
     "typegen": "tsc --emitDeclarationOnly --declaration --declarationDir dist/",
     "prepare": "cross-env NODE_ENV=production npm run build && npm run typegen",
     "watch": "babel -w src --out-dir dist/ --ignore \"**/__tests__\" --extensions \".ts\""
@@ -41,7 +41,7 @@
     "@babel/cli": "^7.12.1",
     "@babel/core": "^7.12.3",
     "@types/ci-info": "2.0.0",
-    "babel-preset-gatsby-package": "^0.7.0-next.0",
+    "babel-preset-gatsby-package": "^0.8.0-next.0",
     "cross-env": "^7.0.2",
     "typescript": "^3.9.7"
   },

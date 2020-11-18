@@ -6,4 +6,4 @@ module.exports = {
     `jest-serializer-path`,
     path.join(__dirname, `utils`, `jest-serializer-omit-undefined`),
   ],
-}
+};
