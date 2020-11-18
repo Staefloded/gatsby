@@ -5,12 +5,12 @@
   "version": "0.1.0",
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build",
-    "build:send": "cross-env BENCHMARK_REPORTING_URL=true gatsby build",
+    "build": "node init && gatsby build",
+    "build:send": "node init && cross-env BENCHMARK_REPORTING_URL=true gatsby build",
     "data-update": "node scripts/data-update.js",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "serve": "gatsby serve"
   },
   "dependencies": {

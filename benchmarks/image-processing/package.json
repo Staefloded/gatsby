@@ -30,9 +30,9 @@
   "license": "MIT",
   "scripts": {
     "bench": "set -x; gatsby clean; NUM_PAGES=${NUM_PAGES:-2000} gatsby build",
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "serve": "gatsby serve",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\""
   },

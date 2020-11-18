@@ -1,6 +1,6 @@
 {
   "name": "gatsby-admin",
-  "version": "0.3.0-next.1",
+  "version": "0.4.0-next.0",
   "main": "index.js",
   "author": "Max Stoiber",
   "license": "MIT",
@@ -20,11 +20,11 @@
     "@typescript-eslint/parser": "^2.34.0",
     "csstype": "^2.6.13",
     "formik": "^2.2.5",
-    "gatsby": "^2.27.0-next.1",
+    "gatsby": "^2.28.0-next.0",
     "gatsby-interface": "^0.0.225",
-    "gatsby-plugin-typescript": "^2.7.0-next.0",
+    "gatsby-plugin-typescript": "^2.8.0-next.0",
     "gatsby-plugin-webfonts": "^1.1.3",
-    "gatsby-source-graphql": "^2.9.0-next.0",
+    "gatsby-source-graphql": "^2.10.0-next.0",
     "lodash-es": "^4.17.15",
     "ncp": "^2.0.0",
     "nodemon": "^2.0.6",
@@ -51,7 +51,7 @@
   "scripts": {
     "develop": "gatsby develop",
     "prebuild": "rimraf public",
-    "build": "node ../gatsby/dist/bin/gatsby.js build --prefix-paths",
+    "build": "node init && node ../gatsby/dist/bin/gatsby.js build --prefix-paths",
     "postbuild": "ncp public ../gatsby/gatsby-admin-public",
     "watch": "nodemon --watch src --ext js,ts,tsx,json --exec \"yarn run build\""
   }

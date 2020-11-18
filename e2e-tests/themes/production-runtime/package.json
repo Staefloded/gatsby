@@ -11,13 +11,13 @@
   },
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write \"src/**/*.js\"",
     "serve": "gatsby serve",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "test": "cross-env CYPRESS_SUPPORT=y npm run build && npm run start-server-and-test",
-    "start-server-and-test": "start-server-and-test serve http://localhost:9000 cy:run",
+    "start-server-and-test": "node init && start-server-and-test serve http://localhost:9000 cy:run",
     "cy:open": "cypress open",
     "cy:run": "(is-ci && cypress run --browser chrome --record) || cypress run --browser chrome"
   },

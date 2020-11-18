@@ -4,8 +4,8 @@
   "version": "0.0.1",
   "scripts": {
     "develop": "gatsby develop",
-    "start": "gatsby develop",
-    "build": "gatsby build",
+    "start": "node init && gatsby develop",
+    "build": "node init && gatsby build",
     "clean": "gatsby clean"
   },
   "license": "0BSD",

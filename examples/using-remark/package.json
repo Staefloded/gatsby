@@ -46,8 +46,8 @@
   "main": "index.js",
   "scripts": {
     "develop": "gatsby develop",
-    "build": "gatsby build",
-    "start": "npm run develop",
+    "build": "node init && gatsby build",
+    "start": "node init && npm run develop",
     "serve": "gatsby serve"
   }
 }

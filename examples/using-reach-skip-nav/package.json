@@ -24,8 +24,8 @@
   "main": "n/a",
   "scripts": {
     "develop": "gatsby develop",
-    "build": "gatsby build",
-    "start": "npm run develop",
+    "build": "node init && gatsby build",
+    "start": "node init && npm run develop",
     "cy:open": "cypress open",
     "cy:run": "cypress run",
     "test:e2e": "start-server-and-test develop http://localhost:8001 cy:open"

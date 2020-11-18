@@ -16,4 +16,4 @@ module.exports = {
     `.cache`,
   ],
   transform: { "^.+\\.js$": `<rootDir>/jest-transformer.js` },
-}
+};

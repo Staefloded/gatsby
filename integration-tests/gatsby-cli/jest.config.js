@@ -15,4 +15,4 @@ module.exports = {
   globals: {
     GLOBAL_GATSBY_CLI_LOCATION,
   },
-}
+};
