@@ -20,7 +20,7 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build --prefix-paths",
+    "build": "node init && gatsby build --prefix-paths",
     "develop": "gatsby develop",
     "test": "jest --config=../jest.config.js gatsby-pipeline/"
   },

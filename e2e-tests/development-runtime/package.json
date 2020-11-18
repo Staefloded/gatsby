@@ -28,10 +28,10 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "cross-env CYPRESS_SUPPORT=y ENABLE_GATSBY_REFRESH_ENDPOINT=true gatsby develop",
     "serve": "gatsby serve",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "format": "prettier --write \"src/**/*.js\"",
     "test": "npm run start-server-and-test || (npm run reset && exit 1)",
     "posttest": "npm run reset",
@@ -40,7 +40,7 @@
     "update": "node scripts/update.js",
     "update:webhook": "node scripts/webhook.js",
     "update:preview": "curl -X POST -d '{ \"fake-data-update\": true }' -H \"Content-Type: application/json\" http://localhost:8000/__refresh",
-    "start-server-and-test": "start-server-and-test develop http://localhost:8000 cy:run",
+    "start-server-and-test": "node init && start-server-and-test develop http://localhost:8000 cy:run",
     "cy:open": "cypress open",
     "cy:run": "(is-ci && cypress run --browser chrome --record) || cypress run --browser chrome"
   },

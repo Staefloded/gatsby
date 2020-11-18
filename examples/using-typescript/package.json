@@ -5,9 +5,9 @@
   "author": "fabien0102 <fabien0102@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "start": "gatsby develop",
+    "start": "node init && gatsby develop",
     "develop": "gatsby develop",
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "type-check": "tsc --noEmit",
     "lint": "eslint . --ignore-path .gitignore --ext .ts,.tsx,.js"
   },
